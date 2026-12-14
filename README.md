@@ -24,6 +24,6 @@ Shifu and the White Fox are here to keep you company while you code.
 Install both Codex pets from https://github.com/WwhdsOne/ShifuAndFox.git
 ```
 
-## B 站系列 · Watch on Bilibili
+## [B 站系列《师父 VS 白毛狐狸》 · Watch on Bilibili](https://space.bilibili.com/85778548/lists/8675375?type=season)
 
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=116986755418247&bvid=BV1ypg96pEMS&cid=40378895046&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+[![《师父 VS 白毛狐狸》第一集画面](./assets/bilibili.jpg)](https://space.bilibili.com/85778548/lists/8675375?type=season)
