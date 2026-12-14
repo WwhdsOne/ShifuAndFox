@@ -26,23 +26,4 @@ Install both Codex pets from https://github.com/WwhdsOne/ShifuAndFox.git
 
 ## B 站系列 · Watch on Bilibili
 
-<p align="center">
-  <a href="https://www.bilibili.com/video/BV1ypg96pEMS/?p=1">
-    <img src="./assets/bilibili.jpg" width="640" alt="点击在哔哩哔哩播放第 1 集《徒弟，你不要再去找那个女人了》">
-  </a>
-  <br>
-  <a href="https://www.bilibili.com/video/BV1ypg96pEMS/?p=1"><strong>▶ 第 1 集 · 徒弟，你不要再去找那个女人了</strong></a>
-  <br>
-  Episode 1 · My Disciple, Don’t Go See That Woman Again
-  <br>
-  <a href="https://space.bilibili.com/85778548">Wwhds</a> · <a href="https://space.bilibili.com/85778548/lists/8675375?type=season">观看完整合集 · Full series</a>
-</p>
-
-<details>
-<summary>播放器嵌入代码 · Embed code</summary>
-
-```html
 <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=116986755418247&bvid=BV1ypg96pEMS&cid=40378895046&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-```
-
-</details>
